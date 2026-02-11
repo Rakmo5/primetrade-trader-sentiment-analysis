@@ -41,7 +41,7 @@ Each row represents one trader on one trading day.
 
 #### Key Features Created
 Feature	Description
-```bash
+
 | Feature | Description |
 |----------|-------------|
 | `daily_pnl` | Total profit/loss per day |
@@ -54,14 +54,14 @@ Feature	Description
 | `risk_group` | High Risk vs Low Risk segment |
 | `perf_group` | Winner vs Loser segment (based on total PnL) |
 | `sentiment_encoded` | Encoded sentiment variable for ML |
-```
+
 Final Dataset: **2,341 trader-day observations × 16 features**
 
 ---
 
 ### 📊 Exploratory Analysis
 Performance vs Sentiment (Mean PnL)
-```bash
+
 | Sentiment | Mean Daily PnL | Interpretation |
 |-----------|---------------|----------------|
 | Fear | Highest | High volatility enables disciplined traders to capture opportunities |
@@ -69,7 +69,7 @@ Performance vs Sentiment (Mean PnL)
 | Extreme Greed | Moderate | Frequent small gains with occasional large losses |
 | Greed | Lowest | Overconfidence leads to suboptimal entries |
 | Neutral | Moderate | Stable but limited profit opportunities |
-```
+
 
 ➡️ Fear regimes provide profitable opportunities for disciplined traders, while Greed regimes exhibit weaker performance.
 
